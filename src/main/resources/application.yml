@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ai-coder-helper
+  profiles:
+    active: local
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        api-key: ${yyj.api-key}
+        model-name: qwen-plus
+      embedding-model:
+        api-key: ${yyj.api-key}
+        model-name: text-embedding-v4
